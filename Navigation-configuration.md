@@ -51,5 +51,5 @@ namespace TransitionShellApp
 
 Now you can navigate inside each ShellContent using shared transitions, following these instructions:
 
-1. Basic shared transitions with fixed elements
-2. Advanced shared transitions between collection of views and their details page
+1. [Basic shared transitions with fixed elements](https://github.com/GiampaoloGabba/Xamarin.Plugin.SharedTransitions/wiki/Basic-shared-transitions-with-fixed-elements)
+2. [Advanced shared transitions between collection of views and their details page](https://github.com/GiampaoloGabba/Xamarin.Plugin.SharedTransitions/wiki/Advanced-shared-transitions-between-collection-of-views-and-their-details-page)
