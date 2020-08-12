@@ -21,5 +21,6 @@ Now you can start the transition doing a standard push between pages:
 When doing a Pop from Page2 to Page1 a return transition will occour
 
 If you need to setup a transitions between a collection and a details page, follow these instructions:
-Advanced shared transitions between collection of views and their details page
+
+[Advanced shared transitions between collection of views and their details page](https://github.com/GiampaoloGabba/Xamarin.Plugin.SharedTransitions/wiki/Advanced-shared-transitions-between-collection-of-views-and-their-details-page)
 
