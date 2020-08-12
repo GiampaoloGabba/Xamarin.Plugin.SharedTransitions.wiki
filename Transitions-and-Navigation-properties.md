@@ -4,6 +4,7 @@
 | -------------------  | ------------------ |
 |```Transition.Name```|The name of the transition used to associate viewvs between pages|
 |```Transition.Group```|The unique group used to associate transition groups in dynamic lists|
+|```Transition.LightSnapshot```|Only for iOS. Take a raster snapshot of the view to transition to preserve all the view's attributes. This snapshot has higher performace. **Use only when size and proportions doesnt change** (or change a little), otherwise the animation will be very bad|
 
 ## SharedTransitionNavigationPage/SharedTransitionShell properties
 
